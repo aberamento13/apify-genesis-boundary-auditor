@@ -1,0 +1,27 @@
+{
+  "title": "GENESIS Boundary Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to audit for HOST_SPLIT / SSRF",
+      "type": "array",
+      "editor": "stringList",
+      "description": "List of URLs or webhook targets to test across Python/Rust URL parsers.",
+      "prefill": ["https://trusted.com\\@evil.com/admin", "https://example.com/ok"]
+    },
+    "yaml_docs": {
+      "title": "YAML configs to audit",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Raw YAML strings to scan for duplicate keys, Norway problem, and alias bombs.",
+      "prefill": ["country: NO\nrole: user\nrole: admin"]
+    },
+    "texts": {
+      "title": "Texts / feeds for Automatism (H_HO) scan",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Text blocks to score for algorithmic repetition / bot-like automatism."
+    }
+  }
+}
