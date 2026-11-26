@@ -5,5 +5,6 @@
   "description": "Batch-audits URLs for cross-parser HOST_SPLIT SSRF bypasses (urllib vs httpx vs yarl vs pydantic_core), YAML config hazards, and algorithmic automatism (H_HO).",
   "version": "0.1",
   "dockerfile": "../Dockerfile",
-  "input": "./input_schema.json"
+  "input": "./input_schema.json",
+  "output": "./output_schema.json"
 }

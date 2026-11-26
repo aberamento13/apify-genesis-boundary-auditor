@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GENESIS Boundary Security & Automatism Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Boundary & Automatism Audit Results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
